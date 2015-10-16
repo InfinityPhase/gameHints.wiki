@@ -1,0 +1,1 @@
+Hello, this is where you can view a selection of hints I have collected, in a quick to read format. All the source files are still in the repo [gameHints](https://github.com/InfinityPhase/gameHints)... Have fun playing games!
